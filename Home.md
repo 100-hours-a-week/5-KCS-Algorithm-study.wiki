@@ -38,7 +38,7 @@ A-[치즈](https://www.acmicpc.net/problem/2638)-골드 3
 
 ***
 
-A-[]()-
+A-[숫자 카드](https://www.acmicpc.net/problem/10815)-실버 5
 
 A-[]()-
 
